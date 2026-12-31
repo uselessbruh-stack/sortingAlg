@@ -2,6 +2,8 @@
 
 A polyglot sorting algorithm performance profiler and interactive visualizer. UB Sort Labs executes **11 sorting algorithms** across **7 programming languages** natively, benchmarks them with microsecond-precision metrics, and renders the results in a premium dark-mode dashboard with real-time animations, cross-language comparisons, and algorithmic complexity charts.
 
+![UB Sort Labs preview](./preview.png)
+
 ---
 
 ## 🌐 Try It Live
